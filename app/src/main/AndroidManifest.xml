@@ -13,6 +13,9 @@
         android:theme="@style/Theme.MotoMarketplace"
         tools:targetApi="31">
         <activity
+            android:name=".SzczegolyActivity"
+            android:exported="false" />
+        <activity
             android:name=".DodajActivity"
             android:exported="false" />
         <activity

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tlo"
+    android:orientation="vertical"
+    tools:context=".SzczegolyActivity">
+
+    <TextView
+        android:id="@+id/tvNaglowek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/granat"
+        android:padding="16dp"
+        android:text="Szczegóły ogłoszenia"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgAuto"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@color/white"
+            android:padding="24dp"
+            android:src="@drawable/baseline_directions_car_24"
+            app:tint="@color/pomarancz" />
+
+        <TextView
+            android:id="@+id/tvNazwa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="BMW 330i G20"
+            android:textColor="@color/black"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvOpis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="2020 • 65 000 km • Benzyna"
+            android:textColor="@color/szary"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvCena"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="159 000 zł"
+            android:textColor="@color/pomarancz"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnPowrot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:backgroundTint="@color/granat"
+        android:text="Powrót" />
+
+</LinearLayout>

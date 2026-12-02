@@ -31,9 +31,19 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Kup / sprzedaj auto"
+        android:text="Kup lub sprzedaj auto"
         android:textColor="@color/szary"
         android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvIlosc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Ogłoszenia w bazie: 5"
+        android:textColor="@color/granat"
+        android:textSize="16sp"
+        android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnOgloszenia"
